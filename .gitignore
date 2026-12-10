@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Collected data (contains post texts and account handles of other people)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
